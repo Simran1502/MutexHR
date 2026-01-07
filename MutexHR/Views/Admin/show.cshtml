@@ -1,0 +1,29 @@
+﻿@model IEnumerable<DAL.Models.Employee>
+
+@{
+    ViewData["Title"] = "Employee List";
+}
+
+<h2>List of Employees</h2>
+
+<table border="1">
+    <tr>
+        <th>Employee ID  |</th>
+        <th>Employee Name  |</th>
+        <th>Action</th>
+    </tr>
+
+    @foreach (var emp in Model)
+    {
+        <tr>
+            <td>@emp.EmpId</td>
+            <td>@emp.EmpName</td>
+            <td>
+                <a asp-action="MoreDetails" asp-route-id="@emp.EmpId">Details</a>
+            </td>
+        </tr>
+    }
+</table>
+
+<br />
+<a asp-action="Login">Create New Employee</a>

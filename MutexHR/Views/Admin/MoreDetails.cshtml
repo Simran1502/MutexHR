@@ -1,0 +1,33 @@
+﻿@model DAL.Models.Employee
+
+@{
+    ViewData["Title"] = "Employee Details";
+}
+
+<h2>Employee Details</h2>
+
+<table border="1">
+    <tr>
+        <td>Employee ID</td>
+        <td>@Model.EmpId</td>
+    </tr>
+    <tr>
+        <td>Name</td>
+        <td>@Model.EmpName</td>
+    </tr>
+    <tr>
+        <td>Department</td>
+        <td>@Model.EmpDept</td>
+    </tr>
+    <tr>
+        <td>Email</td>
+        <td>@Model.EmpEmail</td>
+    </tr>
+    <tr>
+        <td>Salary</td>
+        <td>@Model.Salary</td>
+    </tr>
+</table>
+
+<br />
+<a asp-action="Show">Back to List</a>
